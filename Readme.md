@@ -235,7 +235,7 @@ DS1307-Driver-For-Raspberry-Pi-4/
 
 ## Authors
 
-Final project for the **Embedded Systems** course at HCMC University of Technology and Education — Uy, Vu, Hieu, Huy.
+Final project for the **Embedded Systems** course at HCMC University of Technology and Education.
 
 ## License
 
