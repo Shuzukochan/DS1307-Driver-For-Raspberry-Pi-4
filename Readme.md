@@ -239,4 +239,4 @@ Final project for the **Embedded Systems** course at HCMC University of Technolo
 
 ## License
 
-[MIT](LICENSE.md) © 2024 Shuzuko
+Released under the [MIT License](LICENSE.md) · © 2024 Shuzukochan
